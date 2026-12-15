@@ -29,11 +29,13 @@ file:
     owner: root
     group: root
     filetype: file
-  /usr/local/bin/gosu:
+  /usr/bin/gosu:
     exists: true
     owner: root
     group: root
     filetype: file
+  /usr/local/bin/gosu:
+    exists: false
   /var/lib/postgresql:
     exists: true
     owner: postgres

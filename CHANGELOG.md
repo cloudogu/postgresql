@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [v19.0-1] - 2026-12-15
+### Changed
+- [#102] Update PostgreSQL to v19.0
+  - Major upgrade: all databases are dumped and restored; the data volume needs at least as much free space as the databases currently occupy for the dump
+  - Data checksums are now enabled by default and the data directory moves to `/var/lib/postgresql/19/docker`
+- [#102] Update base image to v3.24.4-1
+- [#78] Use gosu from the Alpine package instead of building it from source
+
 ## [v17.11-2] - 2026-12-08
 ### Added
 - [#100] Exposed command `service-account-rotate` (`rotate-sa.sh`) which replaces the password of an existing service account

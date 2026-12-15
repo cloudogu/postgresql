@@ -1,6 +1,6 @@
 {
   "Name": "official/postgresql",
-  "Version": "19.0-0",
+  "Version": "19.0-1",
   "DisplayName": "PostgreSQL",
   "Description": "PostgreSQL Database.",
   "Url": "https://www.postgresql.org/",

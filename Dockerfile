@@ -8,7 +8,7 @@ FROM registry.cloudogu.com/official/base:3.24.4-1 AS base-image
 FROM postgres:${PG_MAJOR}.${PG_MINOR}-alpine${ALPINE_VERSION}
 
 LABEL NAME="official/postgresql" \
-      VERSION="19.0-0" \
+      VERSION="19.0-1" \
       maintainer="hello@cloudogu.com"
 
 # change the UID and GID for the postgres-user to 1000 so it matches the volume-mounts

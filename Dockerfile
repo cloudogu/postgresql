@@ -5,7 +5,7 @@ ARG ALPINE_VERSION=3.24
 
 FROM registry.cloudogu.com/official/base:3.24.4-1 AS base-image
 
-FROM golang:1.27.2 AS gosu-builder
+FROM golang:1.27.5 AS gosu-builder
 
 WORKDIR /gosu-src
 
